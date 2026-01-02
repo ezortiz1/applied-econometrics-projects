@@ -1,0 +1,3 @@
+This project presents a simulated example of a simple linear regression model applied to income determination.
+Using synthetic data, the relationship between age and weekly salary is analyzed for two delivery platforms.
+The objective is to practice data generation, visualization, and basic econometric modeling in R.
